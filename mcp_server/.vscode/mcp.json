@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "weather": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp",
+        "/home/marco/projects/workshop/mcp_server/weather.py"
+      ],
+      "env": {},
+    }
+  }
+}
